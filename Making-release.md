@@ -24,4 +24,4 @@
 
 **zip**
 
-   git archive --format=zip --prefix=cutechess-1.0.0/ HEAD > cutechess-1.0.0.zip
+    git archive --format=zip --prefix=cutechess-1.0.0/ HEAD > cutechess-1.0.0.zip

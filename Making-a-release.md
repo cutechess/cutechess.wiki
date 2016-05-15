@@ -29,9 +29,9 @@ Copy the CLOP Python script.
 
     $ cp ../tools/clop-cutechess-cli.py .
 
-Copy the manuals in text and HTML format plus the CSS style file. The `doc-html` and `doc-txt` Makefile targets can be used to build the manuals in text and HTML formats. Building requires `mandoc`.
+Copy the manuals in all formats (man, text and HTML) and the CSS style file. The `doc-html` and `doc-txt` Makefile targets can be used to build the manuals in text and HTML formats. Building requires `mandoc`.
 
-    $ cp ../docs/cutechess-cli.6.* ../docs/engines.json.5.* ../docs/man-style.css .
+    $ cp ../docs/cutechess-cli.6* ../docs/engines.json.5* ../docs/man-style.css .
 
 Copy the QtCore library from the Qt installation directory.
 

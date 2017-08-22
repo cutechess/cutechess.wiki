@@ -5,17 +5,26 @@ Instructions on how to create a Cute Chess release on various operating systems.
 ## Windows
 Instruction to make a Windows static release.
 
-Download and install [MSYS2](http://msys2.github.io/) using the default settings. Use the 64 bit or 32 bit installer according your operating system and follow the official instructions to update the MSYS2 packages (here below the shortest way):
+Download and install [MSYS2](http://msys2.github.io/) using the default settings.
+Use the 64 bit or 32 bit installer according your operating system and follow the official instructions to update the MSYS2 packages (here below the shortest way):
 1. `pacman -Syuu` to update the core packages, at request close the console pushing the top-right X button
 2. `pacman -Syuu` to update the other packages
 
+MSYS2 provides 3 different shells:
+* *MSYS2 MinGW 64-bit*, used to build 64 bit applications.
+* *MSYS2 MinGW 32-bit*, used to build 32 bit applications.
+* *MSYS2 MSYS*, used to build MSYS2 core packages.
+
+The default setting installs MSYS2 in to *C:\msys64* folder, the user home is the folder *C:\msys64\home\\<your_username>* (*C:\msys32* for Windows 32 bit).
+
 ### cutechess 64 bit
 1. start a *MSYS2 MinGW 64-bit* console
-2. write and start this script (or simply copy and execute all commands):
+2. write this script with a text editor, name it `make_cute.sh`, and start the script with `bash make_cute.sh` (or simply copy and execute all commands with the console):
 
   ```bash
   #!/bin/bash
   # http://stackoverflow.com/a/34001073/1583123
+  # start the script with: bash make_cute.sh
 
   # update and install packages
   pacman -S --noconfirm zip git make mingw-w64-x86_64-gcc mingw-w64-x86_64-jasper mingw-w64-x86_64-qt5-static
@@ -32,11 +41,12 @@ Download and install [MSYS2](http://msys2.github.io/) using the default settings
 
 ### cutechess 32 bit
 1. start a *MSYS2 MinGW 32-bit* console
-2. write and start this script (or simply copy and execute all commands):
+2. write this script with a text editor, name it `make_cute.sh`, and start the script with `bash make_cute.sh` (or simply copy and execute all commands with the console):
 
   ```bash
   #!/bin/bash
   # http://stackoverflow.com/a/34001073/1583123
+  # start the script with: bash make_cute.sh
 
   # update and install packages
   pacman -S --noconfirm zip git make mingw-w64-i686-gcc mingw-w64-i686-jasper mingw-w64-i686-qt5-static

@@ -32,7 +32,7 @@ The default setting installs MSYS2 in to *C:\msys64* folder, the user home is th
   #  build cutechess-cli and cutechess
   git clone https://github.com/cutechess/cutechess.git
   cd cutechess
-  C:/msys64/mingw64/qt5-static/bin/qmake.exe -config release
+  /mingw64/qt5-static/bin/qmake.exe -config release
   make -j 4
   strip projects/cli/cutechess-cli.exe
   strip projects/gui/cutechess.exe
@@ -54,7 +54,7 @@ The default setting installs MSYS2 in to *C:\msys64* folder, the user home is th
   # build cutechess-cli and cutechess
   git clone https://github.com/cutechess/cutechess.git
   cd cutechess
-  C:/msys32/mingw32/qt5-static/bin/qmake.exe -config release
+  /mingw32/qt5-static/bin/qmake.exe -config release
   make -j 4
   strip projects/cli/cutechess-cli.exe
   strip projects/gui/cutechess.exe

@@ -145,5 +145,5 @@ Write and start this script:
   make -j 4
   strip projects/cli/cutechess-cli
   strip projects/gui/cutechess
-  tar -xzvf ../cutechess-linux-XXbit.tgz COPYING -C projects/cli/ cutechess-cli -C ../gui cutechess
+  tar -czvf ../cutechess-linux-XXbit.tgz COPYING -C projects/cli/ cutechess-cli -C ../gui cutechess
   ```

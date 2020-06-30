@@ -18,15 +18,3 @@ Optionally, you can create plain-text and HTML versions of the manuals with `man
     $ qmake
     $ make doc-html
     $ make doc-txt
-
-Optionally, you can run Cute Chess' unit tests:
-
-    $ cd cutechess/projects/lib/tests
-    $ qmake
-    $ make
-    $ make check
-
-    $ cd cutechess/projects/lib/components/json/tests
-    $ qmake
-    $ make
-    $ make check

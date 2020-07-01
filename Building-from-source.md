@@ -18,3 +18,9 @@ Optionally, you can create plain-text and HTML versions of the manuals with `man
     $ qmake
     $ make doc-html
     $ make doc-txt
+
+## macOS
+
+There are several ways to install Qt on macOS. The most common installation methods are using the [official Qt installer](https://www.qt.io/download-qt-installer) or through [Homebrew](https://brew.sh/). These instructions assume *Homebrew*.
+
+First, [install Homebrew](https://docs.brew.sh/Installation).

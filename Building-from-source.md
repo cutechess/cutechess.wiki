@@ -27,7 +27,7 @@ First, [install Homebrew](https://docs.brew.sh/Installation). The Homebrew insta
 
 Install Qt with Homebrew:
 
-   $ brew install qt
+    $ brew install qt
 
 Run the following commands to clone the Cute Chess repository and build the source:
 

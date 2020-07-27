@@ -57,4 +57,4 @@ Launch the Qt build environment from the Start menu. The executable is named aft
     $ qmake
     $ mingw32-make
 
-Alternatively, you may use the *Qt Creator* tool to build Cute Chess. Open the `cutechess.pro` project in Qt Creator and click **Build** - **Build project "cutechess"**. Click **Build** - **Open Build and Run Kit Selector...** to switch between running the command-line and GUI versions of Cute Chess.
+Alternatively, you may use the *Qt Creator* tool to build Cute Chess. Qt Creator is installed by default when you use the Qt installer. Open the `cutechess.pro` project in Qt Creator and click **Build** - **Build project "cutechess"**. Click **Build** - **Open Build and Run Kit Selector...** to switch between running the command-line and GUI versions of Cute Chess.

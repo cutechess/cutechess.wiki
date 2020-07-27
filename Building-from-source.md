@@ -43,3 +43,18 @@ Optionally, you can create plain-text and HTML versions of the manuals with `man
     $ qmake
     $ make doc-html
     $ make doc-txt
+
+## Windows
+
+There are several compiler options on Windows. The most common ones are GNU GCC and Microsoft Visual Studio C/C++ compiler. These instructions assume GCC through MinGW.
+
+First, [install Qt](https://www.qt.io/download-qt-installer). Select *MinGW* (32-bit or 64-bit depending on your OS) during installation.
+
+The quickest way to get the Cute Chess source code on Windows is to download the source code archive either from the [master branch](https://github.com/cutechess/cutechess/archive/master.zip) or from one of the [releases](https://github.com/cutechess/cutechess/archive/master.zip). Installing Git on Windows is out of scope of this document.
+
+Launch the Qt build environment from the Start menu. The executable is named after the Qt version and compiler, for example *Qt 5.12.9 (MinGW 7.3.0 64-bit)*. Browse to the root directory of the Cute Chess source code and execute the following commands:
+
+    $ qmake
+    $ mingw32-make
+
+Alternatively, you may use the *Qt Creator* tool to build Cute Chess. Open the `cutechess.pro` project in Qt Creator and click **Build** - **Build project "cutechess"**. Click **Build** - **Open Build and Run Kit Selector...** to switch between running the command-line and GUI versions of Cute Chess.

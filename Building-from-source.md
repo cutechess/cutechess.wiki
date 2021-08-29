@@ -2,7 +2,7 @@
 
 First, install the required dependencies for the build:
 
-    # apt install git build-essential qtbase5-dev qt5-qmake qtbase5-dev-tools libqt5svg5-dev
+    $ sudo apt install git build-essential qtbase5-dev qt5-qmake qtbase5-dev-tools libqt5svg5-dev
 
 Run the following commands to clone the Cute Chess repository and build the source:
 
@@ -13,7 +13,7 @@ Run the following commands to clone the Cute Chess repository and build the sour
 
 Optionally, you can create plain-text and HTML versions of the manuals with `mandoc`:
 
-    # apt install mandoc
+    $ sudo apt install mandoc
     $ cd cutechess
     $ qmake
     $ make doc-html

@@ -2,7 +2,7 @@
 
 First, install the required dependencies for the build:
 
-    # apt install git build-essential qtbase5-dev qtchooser qt5-qmake qtbase5-dev-tools libqt5svg5-dev
+    # apt install git build-essential qtbase5-dev qt5-qmake qtbase5-dev-tools libqt5svg5-dev
 
 Run the following commands to clone the Cute Chess repository and build the source:
 

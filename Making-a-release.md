@@ -1,6 +1,7 @@
 > [!NOTE]
 > These instructions are intended for the Cute Chess developers for creating a
-> release.
+> release. If you want to build Cute Chess from source,
+> see [Building from source](https://github.com/cutechess/cutechess/wiki/Building-from-source)
 
 1. Make sure that all features and bug fixes intended for the next release are
    merged to the `master` branch.

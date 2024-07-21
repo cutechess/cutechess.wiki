@@ -11,8 +11,7 @@
 3. Run the release tool located in the root directory of the repository with
    only 1 parameter, the next release number. For example, `./release-tool
    2.0.0`. Follow SemVer and don't prefix the version number with "v".\
-   \
-   If it's a pre-release, run the release tool for each beta release with
+   **If it's a pre-release**, run the release tool for each beta release with
    increasing the beta release number, `./release-tool 2.0.0-beta1`,
    `./release-tool 2.0.0-beta2` and so on. Once you're happy with with the
    release, run the release tool once more for the final release, i.e.
@@ -25,7 +24,7 @@
    close the editor.
 6. Next, you need to push the tags to GitHub: `git push origin master --follow-tags`.
    GitHub CI will pick up the pushed tags and start automatically building
-   binary releases.
+   the binaries for the release.
 7. Go to the GitHub Releases page,
    https://github.com/cutechess/cutechess/releases, and edit the last release.
    It should have the version you gave to `release-tool` and be in "Draft"
@@ -34,8 +33,8 @@
    `CHANGELOG.md`. For pre-releases the release notes are typically omitted. If
    unsure, follow the convention of previous releases.
 9. There are two checkboxes at the bottom which control the release type:
-   pre-release or latest (stable) release. Select the correct one. Publish the
+   pre-release or latest (stable) release. Select the correct one and publish the
    release.
-10. GitHub CI will build the binary releases and attach them automatically to
+10. GitHub CI will build the binaries and attach them automatically to
     the release. The state of the release ("Draft" or something else) doesn't
     matter.

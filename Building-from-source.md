@@ -2,31 +2,17 @@
 
 First, install the required dependencies for the build:
 
-    sudo apt install git build-essential cmake qtbase5-dev qtbase5-dev-tools libqt5svg5-dev
+    sudo apt install git build-essential cmake qt6-base-dev qt6-svg-dev qt6-base-dev-tools qt6-5compat-dev
 
 Run the following commands to clone the Cute Chess repository and build the source:
 
     git clone https://github.com/cutechess/cutechess.git
     cd cutechess
-    mkdir build
-    cd build
-	cmake ..
-	make
+    cmake -S . -B build
+    cmake --build build
 
-You may want to use the Ninja build backend (`sudo apt install ninja-build`) to speedup the build:
-
-	...
-	cmake -G Ninja ..
-	ninja
-
-Optionally, you can create plain-text and HTML versions of the manuals with `mandoc`:
-
-    sudo apt install mandoc
-    cd cutechess
-    mandoc -Tascii docs/cutechess-cli.6 | col -b > docs/cutechess-cli.6.txt
-	mandoc -Tascii docs/engines.json.5 | col -b > docs/engines.json.5.txt
-	mandoc -Thtml -Ostyle=man-style.css docs/cutechess-cli.6 > docs/cutechess-cli.6.html
-	mandoc -Thtml -Ostyle=man-style.css docs/engines.json.5 > docs/engines.json.5.html
+Plain-text and HTML versions of the manual pages are included in the `docs/`
+directory.
 
 ## macOS
 
@@ -36,31 +22,17 @@ First, [install Homebrew](https://docs.brew.sh/Installation). The Homebrew insta
 
 Install Qt and CMake with Homebrew:
 
-    brew install qt cmake
+    brew install cmake qt6 qt5compat
 
 Run the following commands to clone the Cute Chess repository and build the source:
 
     git clone https://github.com/cutechess/cutechess.git
     cd cutechess
-    mkdir build
-    cd build
-	cmake ..
-	make
+    cmake -S . -B build
+    cmake --build build
 
-You may want to use the Ninja build backend (`brew install ninja`) to speedup the build:
-
-	...
-	cmake -G Ninja ..
-	ninja
-
-Optionally, you can create plain-text and HTML versions of the manuals with `mandoc`:
-
-    brew install mandoc
-    cd cutechess
-    mandoc -Tascii docs/cutechess-cli.6 | col -b > docs/cutechess-cli.6.txt
-	mandoc -Tascii docs/engines.json.5 | col -b > docs/engines.json.5.txt
-	mandoc -Thtml -Ostyle=man-style.css docs/cutechess-cli.6 > docs/cutechess-cli.6.html
-	mandoc -Thtml -Ostyle=man-style.css docs/engines.json.5 > docs/engines.json.5.html
+Plain-text and HTML versions of the manual pages are included in the `docs/`
+directory.
 
 ## Windows
 
